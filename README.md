@@ -1,0 +1,2 @@
+# asl-citizen-yolov8-sign-detector
+A lightweight ASL recognition system built using the ASL Citizen dataset. This project detects the top 50 most frequent ASL glosses from video frames using a YOLOv8-based classifier. Includes frame extraction, training pipeline, and a real-time Streamlit demo for sign prediction.
