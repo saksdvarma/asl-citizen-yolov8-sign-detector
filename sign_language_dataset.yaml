@@ -1,0 +1,6 @@
+
+train: ./videos/train
+val: ./videos/val
+test: ./videos/test
+nc: 1  # Number of classes
+names: ['sign_language']  # Class names
